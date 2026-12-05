@@ -333,6 +333,7 @@ async function main() {
   }
 }
 
+
 main().catch(async (err) => {
   console.error("错误:", err.message);
   await sendBarkFailureNotification(err.message);
